@@ -1,0 +1,18 @@
+# Boss直聘视觉解析工具 - 最小依赖
+# 只包含项目直接使用的依赖包
+
+# OCR 核心依赖
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+
+# 图像处理
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# GUI 和屏幕截图
+PyQt5>=5.15.0
+mss>=9.0.0
+
+# 注意：PaddleOCR 会自动安装其依赖（shapely, scikit-image等）
+# 如果遇到依赖问题，请使用 requirements-full.txt

@@ -1,0 +1,17 @@
+# OCR 引擎（替代 PaddleOCR，更稳定且无需 PaddlePaddle）
+rapidocr_onnxruntime==1.4.4
+onnxruntime==1.19.2
+
+# 图像处理
+Pillow==10.1.0
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+numpy==1.26.2
+
+# GUI 和屏幕截图
+PyQt5==5.15.10
+PyQt5-sip==12.13.0
+mss==9.0.1
+
+# 其他工具
+six==1.16.0
